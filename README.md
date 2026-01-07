@@ -1,8 +1,8 @@
-# 📈 Low-Latency Algorithmic Trading Platform
+#  Low-Latency Algorithmic Trading Platform
 
 A full-stack trading simulation platform with real-time market data processing, multiple algorithmic trading strategies, and comprehensive portfolio analytics.
 
-## 🚀 Features
+##  Features
 
 - **Real-time Market Simulation**: WebSocket-based live market data with sub-100ms latency
 - **Algorithmic Trading Strategies**: Momentum, Mean Reversion, Market Making, Arbitrage
@@ -12,7 +12,7 @@ A full-stack trading simulation platform with real-time market data processing, 
 - **User Authentication**: Secure JWT-based authentication
 - **Responsive UI**: Modern, professional trading interface
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Frontend
 - React 18 + TypeScript
@@ -32,13 +32,13 @@ A full-stack trading simulation platform with real-time market data processing, 
 - Docker & Docker Compose
 - GitHub Actions
 
-## 📋 Prerequisites
+##  Prerequisites
 
 - Node.js 18+
 - Docker Desktop
 - Git
 
-## 🏁 Quick Start
+##  Quick Start
 
 ### 1. Clone the repository
 ```bash
@@ -65,6 +65,7 @@ cd frontend
 npm install
 npm run dev
 ```
+
 
 
 
