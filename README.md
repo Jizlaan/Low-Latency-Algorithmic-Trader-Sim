@@ -66,14 +66,6 @@ npm install
 npm run dev
 ```
 
-### 5. Access the application
-- Frontend: http://localhost:5173
-- Backend API: http://localhost:3000
 
-## 👤 Author
 
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your Name](https://linkedin.com/in/yourname)
-```
 
