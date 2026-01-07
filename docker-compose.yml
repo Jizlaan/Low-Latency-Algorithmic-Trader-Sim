@@ -1,0 +1,33 @@
+# docker-compose.yml
+
+version: '3.8'
+
+services:
+  # 1. Backend Service (Reads from ./backend/Dockerfile)
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    
+    # Map container port 3000 to host port 3000
+    ports:
+      - "3000:3000"
+    
+    depends_on:
+      - redis
+    
+    # Environment variables for your backend to connect to the Redis service
+    environment:
+      REDIS_HOST: redis
+      REDIS_PORT: 6379
+    
+    # Optional: Volumes for development (live code changes)
+    volumes:
+      - ./backend:/app
+      - /app/node_modules # Exclude node_modules from mounting
+
+  # 2. Redis Service
+  redis:
+    image: 'redis:7-alpine'
+    ports:
+      - '6379:6379'
